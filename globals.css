@@ -1,0 +1,17 @@
+:root{--bg:#0f1724;--accent:#6ee7b7;--muted:#9aa4b2}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Arial;background:linear-gradient(180deg,#071123 0%, #081426 60%);color:#e6eef6}
+.container{max-width:1050px;margin:0 auto;padding:28px}
+.top{display:flex;justify-content:space-between;align-items:center}
+.top nav a{margin-left:12px;color:var(--muted);text-decoration:none}
+.hero{display:flex;justify-content:space-between;gap:20px;align-items:flex-start;padding:28px 0}
+.lead{color:var(--muted)}
+.card{background:rgba(11,17,32,0.7);padding:16px;border-radius:12px;box-shadow:0 8px 24px rgba(2,6,23,0.6)}
+.posts-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.btn{display:inline-block;margin-top:8px;padding:8px 12px;border-radius:8px;background:linear-gradient(90deg,#4ade80,#06b6d4);color:#052022;text-decoration:none}
+.market ul{list-style:none;padding:0;margin:8px 0}
+.market-row{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(255,255,255,0.03)}
+.muted{color:var(--muted);font-size:13px}
+
+@media (max-width:900px){.posts-grid{grid-template-columns:repeat(2,1fr)}.hero{flex-direction:column}}
+@media (max-width:600px){.posts-grid{grid-template-columns:1fr}}

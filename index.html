@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FinSight — Smart Finance Blog</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#">FinSight</a>
+      <nav class="nav-links">
+        <a href="#posts">Posts</a>
+        <a href="#market">Market</a>
+        <a href="#tools">Tools</a>
+        <a href="#about">About</a>
+      </nav>
+      <div class="actions">
+        <button id="subscribeTop" class="btn btn-ghost">Subscribe</button>
+        <button class="btn btn-primary">Get Started</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <h1>Make smarter money moves — clear, actionable finance insights.</h1>
+          <p class="lead">Daily articles, market snapshots, calculators and curated strategies to grow, protect and simplify your finances.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-xl btn-primary" href="#posts">Read Latest</a>
+            <a class="btn btn-xl btn-ghost" href="#tools">Try Tools</a>
+          </div>
+          <div class="trust">Trusted by <strong>50k+</strong> readers • Updated daily</div>
+        </div>
+        <div class="hero-right">
+          <div class="card glass market-card">
+            <div class="market-header">Market Snapshot</div>
+            <div class="market-grid">
+              <div class="market-item">S&P 500<span class="up">+0.84%</span></div>
+              <div class="market-item">NASDAQ<span class="up">+1.21%</span></div>
+              <div class="market-item">Dow Jones<span class="down">-0.12%</span></div>
+              <div class="market-item">BTC<span class="up">+2.8%</span></div>
+            </div>
+            <div class="market-footer">Updated 10m ago • <a href="#market">Full market</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="posts" class="container section posts">
+      <h2>Latest Posts</h2>
+      <div class="posts-grid">
+        <article class="post card">
+          <img src="https://images.unsplash.com/photo-1549421263-3f9a4fb9b0b4?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=1" alt="economy">
+          <div class="post-body">
+            <h3>How to Build a Low-Cost Diversified Portfolio</h3>
+            <p>Step-by-step plan for investors of every level — ETFs, rebalancing, tax efficiency.</p>
+            <div class="post-meta"><span>6 min read</span><button class="btn btn-sm">Read</button></div>
+          </div>
+        </article>
+
+        <article class="post card">
+          <img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=2" alt="budgeting">
+          <div class="post-body">
+            <h3>The Simple Budget That Actually Works</h3>
+            <p>A minimalist budgeting approach that keeps your goals in focus without spreadsheets.</p>
+            <div class="post-meta"><span>4 min read</span><button class="btn btn-sm">Read</button></div>
+          </div>
+        </article>
+
+        <article class="post card">
+          <img src="https://images.unsplash.com/photo-1573164574572-cb89e39749b4?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=3" alt="crypto">
+          <div class="post-body">
+            <h3>Crypto: Avoiding Common Behavioral Traps</h3>
+            <p>How to evaluate risk and set guardrails for volatile investments.</p>
+            <div class="post-meta"><span>7 min read</span><button class="btn btn-sm">Read</button></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="market" class="container section market">
+      <h2>Market Insights</h2>
+      <div class="market-panels">
+        <div class="card panel">
+          <h3>Macro Trends</h3>
+          <p>Inflation cooling, central bank signals, and what it means for bonds and equities.</p>
+          <a class="btn btn-sm btn-primary" href="#">Explore</a>
+        </div>
+        <div class="card panel">
+          <h3>Earnings Watch</h3>
+          <p>Companies to watch this quarter and strategies for navigating earnings volatility.</p>
+          <a class="btn btn-sm btn-primary" href="#">Explore</a>
+        </div>
+        <div class="card panel">
+          <h3>Macro Data</h3>
+          <p>Quick data: unemployment, CPI, GDP, PMI — updated weekly.</p>
+          <a class="btn btn-sm btn-primary" href="#">Explore</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="tools" class="container section tools">
+      <h2>Free Tools</h2>
+      <div class="tools-grid">
+        <div class="card tool">
+          <h4>Retirement Calculator</h4>
+          <p>Estimate savings, returns and target launch date.</p>
+          <button class="btn btn-sm btn-ghost">Open</button>
+        </div>
+        <div class="card tool">
+          <h4>Investment Fee Analyzer</h4>
+          <p>See how fees impact your returns over time.</p>
+          <button class="btn btn-sm btn-ghost">Open</button>
+        </div>
+        <div class="card tool">
+          <h4>Budget Builder</h4>
+          <p>Create a personalized simple budget in minutes.</p>
+          <button class="btn btn-sm btn-ghost">Open</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="container section about">
+      <h2>About FinSight</h2>
+      <p>FinSight combines clear writing, data-driven insights, and practical tools to help you make better financial decisions. Our content is written by experienced investors and certified financial planners.</p>
+      <div class="about-cta"><button class="btn btn-primary">Subscribe</button> <button class="btn btn-ghost">Contact Us</button></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© <strong>FinSight</strong> 2026 · Built with clarity</div>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
